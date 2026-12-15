@@ -7,7 +7,7 @@
 [![Mobile Friendly](https://img.shields.io/badge/Mobile-Friendly-4CAF50?style=for-the-badge)](#)
 
 > ✨ Website resmi **Kos Muslimah Humaira UMS** — hunian nyaman, aman, dan syar'i di Surakarta.  
-> Dibangun dengan desain modern terinspirasi dari Apple.com, dioptimalkan untuk kecepatan & SEO.
+> Dibangun dengan desain modern, dioptimalkan untuk kecepatan & SEO.
 
 ---
 
