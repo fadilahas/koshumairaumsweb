@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fadilahas.github.io/kos-humaira-ums/sitemap.xml
