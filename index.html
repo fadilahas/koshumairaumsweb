@@ -782,4 +782,82 @@
                        class="text-gray-600 hover:text-brand-600 transition-colors" aria-label="Instagram Kos Muslimah Humaira">
                         <i data-lucide="instagram" class="w-5 h-5" aria-hidden="true"></i>
                     </a>
-                    <a href="https://www.google.com/maps?q=Kost+Muslimah+%22HUMAIRA%22+UMS,+Gonilan,+Jl.+Menco+Raya+XIV+No.14,+Nilasari,+Baru,+Kec.+Kartasura,+Kabupaten+Sukoharjo,+Jawa+Tengah+57169&amp;ftid=0x2e7a145dd55a7451:0x74ef501874d54371&amp;entry=gps&amp;shh=CAE&amp;lucs=,94231188,100821559,100809209,100849095,100838877,121816461,100850371,100798797,100848091&amp;g_ep=CAISEjI2LjQ5LjAuMDMyMjM0MjQ2MBgBIIgnKlksOTQyMzExODgsMTAwODIxNTU5LDEwMDgwOTIwOSwxMDA4NDkwOTUsMTAwODM4ODc3LDEyMTgxNjQ2MSwxMDA4N
+                    <a href="https://www.google.com/maps?q=Kost+Muslimah+%22HUMAIRA%22+UMS,+Gonilan,+Jl.+Menco+Raya+XIV+No.14,+Nilasari,+Baru,+Kec.+Kartasura,+Kabupaten+Sukoharjo,+Jawa+Tengah+57169&amp;ftid=0x2e7a145dd55a7451:0x74ef501874d54371&amp;entry=gps&amp;shh=CAE&amp;lucs=,94231188,100821559,100809209,100849095,100838877,121816461,100850371,100798797,100848091&amp;g_ep=CAISEjI2LjQ5LjAuMDMyMjM0MjQ2MBgBIIgnKlksOTQyMzExODgsMTAwODIxNTU5LDEwMDgwOTIwOSwxMDA4NDkwOTUsMTAwODM4ODc3LDEyMTgxNjQ2MSwxMDA4NTAzNzEsMTAwNzk4Nzk3LDEwMDg0ODA5MUICSUQ%3D&amp;skid=b5088be6-fce4-4396-b620-11be697c0002&amp;g_st=ic"
+                       class="text-gray-600 hover:text-brand-600 transition-colors" aria-label="Kos Humaira UMS di Google Maps">
+                        <i data-lucide="map-pin" class="w-5 h-5" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <noscript>
+        <style>.fade-in-up { opacity: 1 !important; transform: none !important; }</style>
+    </noscript>
+
+    <script>
+        if (window.lucide) lucide.createIcons();
+
+        document.addEventListener('DOMContentLoaded', function () {
+
+            var revealEls = document.querySelectorAll('.fade-in-up');
+            if ('IntersectionObserver' in window) {
+                var observer = new IntersectionObserver(function (entries) {
+                    entries.forEach(function (entry) {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('visible');
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+                revealEls.forEach(function (el) { observer.observe(el); });
+            } else {
+                revealEls.forEach(function (el) { el.classList.add('visible'); });
+            }
+
+            var btn = document.getElementById('mobile-menu-btn');
+            var menu = document.getElementById('mobile-menu');
+
+            function setMenu(open) {
+                menu.classList.toggle('hidden', !open);
+                btn.setAttribute('aria-expanded', String(open));
+                btn.setAttribute('aria-label', open ? 'Tutup menu navigasi' : 'Buka menu navigasi');
+            }
+
+            btn.addEventListener('click', function () {
+                setMenu(menu.classList.contains('hidden'));
+            });
+
+            menu.querySelectorAll('a').forEach(function (link) {
+                link.addEventListener('click', function () { setMenu(false); });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && !menu.classList.contains('hidden')) {
+                    setMenu(false);
+                    btn.focus();
+                }
+            });
+
+            document.addEventListener('click', function (e) {
+                if (!menu.classList.contains('hidden') &&
+                    !menu.contains(e.target) && !btn.contains(e.target)) {
+                    setMenu(false);
+                }
+            });
+
+            var nav = document.getElementById('navbar');
+            var ticking = false;
+            window.addEventListener('scroll', function () {
+                if (ticking) return;
+                ticking = true;
+                requestAnimationFrame(function () {
+                    nav.classList.toggle('shadow-sm', window.scrollY > 10);
+                    ticking = false;
+                });
+            }, { passive: true });
+        });
+    </script>
+</body>
+</html>
