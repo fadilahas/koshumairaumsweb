@@ -4,64 +4,197 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    
+
     <!-- SEO UTAMA -->
     <title>Kos Muslimah Humaira UMS | Hunian Nyaman, Aman & Syar'i di Surakarta</title>
-    <meta name="description" content="Kos eksklusif putri dekat Universitas Muhammadiyah Surakarta (UMS). Fasilitas lengkap, AC, WiFi kencang, lingkungan syar'i, dan keamanan 24 jam. Pesan sekarang!">
-    <meta name="keywords" content="kos muslimah ums, kos putri surakarta, kos dekat ums, kos syar'i kartasura, hunian mahasiswa ums">
+    <meta name="description" content="Kos eksklusif putri dekat Universitas Muhammadiyah Surakarta (UMS). Fasilitas lengkap, AC, WiFi kencang, lingkungan syar'i, dan keamanan 24 jam. Kunjungan dengan janji temu — hubungi Pak Rudi sekarang!">
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="author" content="Kos Muslimah Humaira UMS">
-    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#db2777">
     <link rel="canonical" href="https://fadilahas.github.io/kos-humaira-ums/">
 
-    <!-- OPEN GRAPH (Untuk Preview WhatsApp/Facebook/Instagram) -->
+    <!-- FAVICON (inline SVG, hemat 1 request) -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23db2777'/%3E%3Ctext x='50' y='72' font-size='62' font-family='Arial,sans-serif' font-weight='bold' fill='white' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+
+    <!-- OPEN GRAPH (gambar pakai CDN HD agar preview WA pasti tampil) -->
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:site_name" content="Kos Muslimah Humaira UMS">
     <meta property="og:url" content="https://fadilahas.github.io/kos-humaira-ums/">
     <meta property="og:title" content="Kos Muslimah Humaira UMS | Hunian Nyaman & Syar'i">
-    <meta property="og:description" content="Kos eksklusif putri dekat UMS. Fasilitas lengkap, lingkungan tenang dan syar'i.">
-    <meta property="og:image" content="https://fadilahas.github.io/kos-humaira-ums/assets/images/hero.jpg">
+    <meta property="og:description" content="Kos eksklusif putri dekat UMS. Fasilitas lengkap, lingkungan tenang dan syar'i. Kunjungan dengan janji temu.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&h=630&q=80">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Interior kamar kos yang modern dan bersih">
 
     <!-- TWITTER CARD -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Kos Muslimah Humaira UMS">
     <meta name="twitter:description" content="Hunian nyaman, aman, dan syar'i khusus putri di Surakarta.">
-    <meta name="twitter:image" content="https://fadilahas.github.io/kos-humaira-ums/assets/images/hero.jpg">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&h=630&q=80">
 
-    <!-- KEAMANAN: Content Security Policy (CSP) -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com https://unpkg.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self';">
+    <!-- KEAMANAN: CSP -->
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'self';
+                   script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com https://unpkg.com;
+                   style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+                   font-src https://fonts.gstatic.com;
+                   img-src 'self' data: https:;
+                   connect-src 'self';
+                   object-src 'none';
+                   base-uri 'self';
+                   form-action 'self'">
 
-    <!-- PRECONNECT UNTUK PERFORMA -->
+    <!-- PRECONNECT (fonts, libs, CDN foto HD) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdn.tailwindcss.com">
     <link rel="preconnect" href="https://unpkg.com">
+    <link rel="preconnect" href="https://images.unsplash.com">
 
-    <!-- FONTS & STYLES -->
+    <!-- FONTS & LIBRARIES -->
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
 
-    <!-- SCHEMA.ORG JSON-LD (SANGAT PENTING UNTUK SEO LOKAL GOOGLE) -->
+    <!-- SCHEMA.ORG: LODGING BUSINESS -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "LodgingBusiness",
+      "@id": "https://fadilahas.github.io/kos-humaira-ums/#lodging",
       "name": "Kos Muslimah Humaira UMS",
-      "image": "https://fadilahas.github.io/kos-humaira-ums/assets/images/hero.jpg",
-      "description": "Kos eksklusif putri dekat Universitas Muhammadiyah Surakarta dengan fasilitas lengkap dan lingkungan syar'i.",
+      "url": "https://fadilahas.github.io/kos-humaira-ums/",
+      "image": [
+        "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1600&q=85",
+        "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=800&q=85",
+        "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=600&q=85"
+      ],
+      "description": "Kos eksklusif putri dekat Universitas Muhammadiyah Surakarta dengan fasilitas lengkap, lingkungan syar'i, dan keamanan 24 jam. Kunjungan/survei lokasi dilayani dengan janji temu (by appointment).",
+      "telephone": "+6289678687657",
+      "priceRange": "Rp 950.000 - Rp 1.100.000",
+      "currenciesAccepted": "IDR",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "name": "Rudi (Pengelola Kos)",
+        "telephone": "+6289678687657",
+        "contactType": "reservations",
+        "availableLanguage": "id"
+      },
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Jl. Menco XIV No.14, Nilasari Baru, Gonilan",
         "addressLocality": "Kartasura",
         "addressRegion": "Jawa Tengah",
         "postalCode": "57169",
-        "addressCountry": "Indonesia"
+        "addressCountry": "ID"
       },
-      "telephone": "089678687657",
-      "priceRange": "Rp 950.000 - Rp 1.100.000",
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=Jl.%20Menco%20XIV%20No.14%2C%20Nilasari%20Baru%2C%20Gonilan%2C%20Kartasura",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Mahasiswi muslimah"
+      },
       "amenityFeature": [
         { "@type": "LocationFeatureSpecification", "name": "WiFi 100 Mbps", "value": true },
         { "@type": "LocationFeatureSpecification", "name": "Full AC", "value": true },
-        { "@type": "LocationFeatureSpecification", "name": "Keamanan 24 Jam", "value": true }
+        { "@type": "LocationFeatureSpecification", "name": "Keamanan 24 Jam", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "CCTV 24 Jam", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Dapur & Ruang Makan Bersama", "value": true }
+      ],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "name": "Tipe Standard",
+          "price": "950000",
+          "priceCurrency": "IDR",
+          "availability": "https://schema.org/InStock",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "950000",
+            "priceCurrency": "IDR",
+            "unitCode": "MON",
+            "unitText": "bulan"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Tipe Premium",
+          "price": "1000000",
+          "priceCurrency": "IDR",
+          "availability": "https://schema.org/InStock",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "1000000",
+            "priceCurrency": "IDR",
+            "unitCode": "MON",
+            "unitText": "bulan"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Tipe VIP",
+          "price": "1100000",
+          "priceCurrency": "IDR",
+          "availability": "https://schema.org/InStock",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "1100000",
+            "priceCurrency": "IDR",
+            "unitCode": "MON",
+            "unitText": "bulan"
+          }
+        }
+      ]
+    }
+    </script>
+
+    <!-- SCHEMA.ORG: FAQ (sinkron dengan FAQ yang tampil di halaman) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Berapa harga sewa kamar di Kos Muslimah Humaira UMS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Harga sewa mulai Rp 950.000/bulan (Tipe Standard), Rp 1.000.000/bulan (Tipe Premium), hingga Rp 1.100.000/bulan (Tipe VIP), tanpa biaya deposit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah kos ini khusus mahasiswi putri?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ya. Kos Muslimah Humaira adalah hunian 100% muslimah dengan lingkungan syar'i dan pengawasan pengelola kos, Pak Rudi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa jarak kos ke kampus UMS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sekitar 5 menit dari Universitas Muhammadiyah Surakarta, dapat ditempuh dengan jalan kaki atau berkendara singkat."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Fasilitas apa saja yang tersedia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "WiFi 100 Mbps, AC, kamar mandi dalam (Tipe Premium & VIP), CCTV 24 jam, dapur dan ruang makan bersama, serta keamanan 24 jam."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana cara survei atau berkunjung ke kos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kunjungan dilayani dengan janji temu (by appointment). Hubungi Pak Rudi selaku pengelola via WhatsApp di 0896-7868-7657 untuk mengatur jadwal kunjungan."
+          }
+        }
       ]
     }
     </script>
@@ -70,7 +203,7 @@
         tailwind.config = {
             theme: {
                 extend: {
-                    fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+                    fontFamily: { sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'] },
                     colors: {
                         brand: { 50: '#fdf2f8', 100: '#fce7f3', 500: '#ec4899', 600: '#db2777', 900: '#831843' }
                     }
@@ -80,257 +213,599 @@
     </script>
 
     <style>
-        .fade-in-up { opacity: 0; transform: translateY(40px); transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
-        .fade-in-up.visible { opacity: 1; transform: translateY(0); }
-        .glass-nav { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-bottom: 1px solid rgba(0, 0, 0, 0.05); }
-        .text-gradient { background: linear-gradient(135deg, #ec4899 0%, #8b5cf6 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
-        .bg-gradient-brand { background: linear-gradient(135deg, #ec4899 0%, #8b5cf6 100%); }
-        .hover-lift { transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease; }
-        .hover-lift:hover { transform: translateY(-8px); box-shadow: 0 20px 40px -10px rgba(236, 72, 153, 0.15); }
+        /* Reveal on scroll */
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity .8s cubic-bezier(.16,1,.3,1), transform .8s cubic-bezier(.16,1,.3,1);
+            transition-delay: var(--d, 0s);
+        }
+        .fade-in-up.visible { opacity: 1; transform: none; }
+
+        .glass-nav {
+            background: rgba(255,255,255,.8);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(0,0,0,.05);
+        }
+
+        .text-gradient {
+            background: linear-gradient(135deg,#ec4899 0%,#8b5cf6 100%);
+            -webkit-background-clip: text; background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-gradient-brand { background: linear-gradient(135deg,#ec4899 0%,#8b5cf6 100%); }
+
+        /* Finishing "HD": warna lebih hidup & kontras naik tipis di semua foto */
+        .img-hd { filter: saturate(1.12) contrast(1.06) brightness(1.02); }
+
+        .hover-lift {
+            transition: transform .4s cubic-bezier(.16,1,.3,1), box-shadow .4s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px -10px rgba(236,72,153,.15);
+        }
+
+        /* Offset anchor agar tidak tertutup navbar fixed */
+        section[id] { scroll-margin-top: 5rem; }
+
+        /* Focus ring konsisten & terlihat */
+        :where(a, button, summary):focus-visible {
+            outline: 2px solid #db2777;
+            outline-offset: 3px;
+            border-radius: 6px;
+        }
+
+        /* FAQ accordion */
+        details > summary { list-style: none; cursor: pointer; }
+        details > summary::-webkit-details-marker { display: none; }
+        details[open] .faq-icon { transform: rotate(45deg); }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            .fade-in-up { opacity: 1 !important; transform: none !important; transition: none !important; }
+            .hover-lift, .hover-lift:hover { transform: none !important; transition: none !important; }
+            .faq-icon { transition: none !important; }
+        }
     </style>
 </head>
+
 <body class="font-sans text-gray-900 antialiased bg-white selection:bg-brand-100 selection:text-brand-900">
 
-    <!-- Navbar -->
-    <nav class="fixed w-full z-50 glass-nav transition-all duration-300" id="navbar">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- SKIP LINK FOR ACCESSIBILITY -->
+    <a href="#konten"
+       class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:bg-gray-900 focus:text-white focus:px-4 focus:py-2 focus:rounded-full focus:text-sm focus:font-semibold">
+        Lewati ke konten utama
+    </a>
+
+    <!-- ================= HEADER / NAVBAR ================= -->
+    <header class="fixed w-full z-50 glass-nav transition-shadow duration-300" id="navbar">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" aria-label="Navigasi utama">
             <div class="flex justify-between items-center h-16">
-                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer" onclick="window.scrollTo(0,0)">
-                    <div class="w-8 h-8 rounded-lg bg-gradient-brand flex items-center justify-center text-white font-bold text-lg">H</div>
-                    <span class="font-bold text-xl tracking-tight text-gray-900">Humaira <span class="text-gray-500 font-medium">UMS</span></span>
-                </div>
-                <div class="hidden md:flex space-x-8">
-                    <a href="#beranda" class="text-sm font-medium text-gray-600 hover:text-brand-600 transition-colors">Beranda</a>
-                    <a href="#fasilitas" class="text-sm font-medium text-gray-600 hover:text-brand-600 transition-colors">Fasilitas</a>
-                    <a href="#kamar" class="text-sm font-medium text-gray-600 hover:text-brand-600 transition-colors">Tipe Kamar</a>
-                    <a href="#kontak" class="text-sm font-medium text-gray-600 hover:text-brand-600 transition-colors">Kontak</a>
-                </div>
+
+                <a href="#beranda" class="flex-shrink-0 flex items-center gap-2" aria-label="Kos Muslimah Humaira UMS — beranda">
+                    <span class="w-8 h-8 rounded-lg bg-gradient-brand flex items-center justify-center text-white font-bold text-lg" aria-hidden="true">H</span>
+                    <span class="font-bold text-xl tracking-tight text-gray-900">
+                        Humaira <span class="text-gray-500 font-medium">UMS</span>
+                    </span>
+                </a>
+
+                <ul class="hidden md:flex items-center space-x-8">
+                    <li><a href="#beranda" class="text-sm font-medium text-gray-600 hover:text-brand-600 transition-colors">Beranda</a></li>
+                    <li><a href="#fasilitas" class="text-sm font-medium text-gray-600 hover:text-brand-600 transition-colors">Fasilitas</a></li>
+                    <li><a href="#kamar" class="text-sm font-medium text-gray-600 hover:text-brand-600 transition-colors">Tipe Kamar</a></li>
+                    <li><a href="#faq" class="text-sm font-medium text-gray-600 hover:text-brand-600 transition-colors">FAQ</a></li>
+                    <li><a href="#kontak" class="text-sm font-medium text-gray-600 hover:text-brand-600 transition-colors">Kontak</a></li>
+                </ul>
+
                 <div class="hidden md:flex">
-                    <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" class="bg-gray-900 text-white px-5 py-2 rounded-full text-sm font-medium hover:bg-gray-800 transition-all hover:scale-105 active:scale-95">
+                    <a href="https://wa.me/6289678687657?text=Halo%20Pak%20Rudi%20%28Kos%20Muslimah%20Humaira%29%2C%20saya%20ingin%20bertanya%20tentang%20kamar%20yang%20tersedia."
+                       target="_blank" rel="noopener noreferrer"
+                       class="bg-gray-900 text-white px-5 py-2 rounded-full text-sm font-medium hover:bg-gray-800 transition-all hover:scale-105 active:scale-95">
                         Pesan Sekarang
                     </a>
                 </div>
-                <div class="md:hidden flex items-center">
-                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-gray-900 focus:outline-none" aria-label="Buka menu">
-                        <i data-lucide="menu" class="w-6 h-6"></i>
-                    </button>
-                </div>
-            </div>
-        </div>
-        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full">
-            <div class="px-4 pt-2 pb-6 space-y-1">
-                <a href="#beranda" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-600 hover:bg-gray-50 rounded-md">Beranda</a>
-                <a href="#fasilitas" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-600 hover:bg-gray-50 rounded-md">Fasilitas</a>
-                <a href="#kamar" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-600 hover:bg-gray-50 rounded-md">Tipe Kamar</a>
-                <a href="https://wa.me/6289678687657" target="_blank" rel="noopener noreferrer" class="block px-3 py-3 text-base font-medium text-brand-600 font-semibold">Pesan via WhatsApp</a>
-            </div>
-        </div>
-    </nav>
 
-    <!-- Hero Section -->
-    <section id="beranda" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
-        <div class="absolute inset-0 -z-10">
-            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[1000px] h-[600px] bg-brand-100 rounded-full blur-3xl opacity-30"></div>
-            <div class="absolute bottom-0 right-0 w-[800px] h-[600px] bg-purple-100 rounded-full blur-3xl opacity-30"></div>
-        </div>
-
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <div class="fade-in-up">
-                <span class="inline-block py-1 px-3 rounded-full bg-brand-50 text-brand-600 text-sm font-semibold mb-6 border border-brand-100">
-                    ✨ Kos Eksklusif Putri Dekat Kampus UMS
-                </span>
-                <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight text-gray-900 mb-6 leading-tight">
-                    Hunian Nyaman.<br>
-                    <span class="text-gradient">Tenang & Syar'i.</span>
-                </h1>
-                <p class="mt-4 max-w-2xl mx-auto text-xl text-gray-500 font-light leading-relaxed">
-                    Kos Muslimah Humaira menghadirkan pengalaman tinggal yang modern, aman, dan mendukung produktivitas akademikmu di Surakarta.
-                </p>
-                <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center items-center">
-                    <a href="#kamar" class="w-full sm:w-auto px-8 py-4 rounded-full bg-gradient-brand text-white font-semibold text-lg hover:shadow-lg hover:shadow-brand-500/30 transition-all hover:scale-105 active:scale-95 flex items-center justify-center gap-2">
-                        Lihat Tipe Kamar <i data-lucide="arrow-right" class="w-5 h-5"></i>
-                    </a>
-                    <a href="https://wa.me/6289678687657" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-8 py-4 rounded-full bg-white text-gray-900 font-semibold text-lg border border-gray-200 hover:bg-gray-50 transition-all hover:scale-105 active:scale-95 flex items-center justify-center gap-2">
-                        <i data-lucide="message-circle" class="w-5 h-5 text-green-600"></i> Chat WhatsApp
-                    </a>
-                </div>
+                <button id="mobile-menu-btn" type="button"
+                        class="md:hidden text-gray-600 hover:text-gray-900 p-2 -mr-2"
+                        aria-controls="mobile-menu" aria-expanded="false" aria-label="Buka menu navigasi">
+                    <i data-lucide="menu" class="w-6 h-6" aria-hidden="true"></i>
+                </button>
             </div>
-            
-            <div class="mt-16 fade-in-up delay-200">
-                <div class="relative rounded-3xl overflow-hidden shadow-2xl shadow-gray-200/50 border border-gray-100">
-                    <!-- GANTI src DI BAWAH INI DENGAN: assets/images/hero.jpg -->
-                    <img src="assets/images/hero.jpg" alt="Interior Kos Muslimah Humaira UMS yang Modern dan Bersih" width="1600" height="900" class="w-full h-[400px] md:h-[600px] object-cover hover:scale-105 transition-transform duration-700" onerror="this.src='https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1600&q=80'">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
-                    <div class="absolute bottom-8 left-8 text-white">
-                        <p class="text-sm font-medium opacity-90">Interior Premium</p>
-                        <p class="text-2xl font-bold">Desain Minimalis Modern</p>
+        </nav>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full shadow-lg">
+            <ul class="px-4 pt-2 pb-6 space-y-1">
+                <li><a href="#beranda" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-600 hover:bg-gray-50 rounded-md">Beranda</a></li>
+                <li><a href="#fasilitas" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-600 hover:bg-gray-50 rounded-md">Fasilitas</a></li>
+                <li><a href="#kamar" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-600 hover:bg-gray-50 rounded-md">Tipe Kamar</a></li>
+                <li><a href="#faq" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-600 hover:bg-gray-50 rounded-md">FAQ</a></li>
+                <li><a href="#kontak" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-600 hover:bg-gray-50 rounded-md">Kontak</a></li>
+                <li>
+                    <a href="https://wa.me/6289678687657?text=Halo%20Pak%20Rudi%20%28Kos%20Muslimah%20Humaira%29%2C%20saya%20ingin%20bertanya%20tentang%20kamar%20yang%20tersedia."
+                       target="_blank" rel="noopener noreferrer"
+                       class="block px-3 py-3 mt-2 text-base font-semibold text-brand-600 hover:bg-brand-50 rounded-md">
+                        Pesan via WhatsApp
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <main id="konten">
+
+        <!-- ================= HERO ================= -->
+        <section id="beranda" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+            <div class="absolute inset-0 -z-10" aria-hidden="true">
+                <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[1000px] h-[600px] bg-brand-100 rounded-full blur-3xl opacity-30"></div>
+                <div class="absolute bottom-0 right-0 w-[800px] h-[600px] bg-purple-100 rounded-full blur-3xl opacity-30"></div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <div class="fade-in-up">
+                    <span class="inline-block py-1 px-3 rounded-full bg-brand-50 text-brand-600 text-sm font-semibold mb-6 border border-brand-100">
+                        ✨ Kos Eksklusif Putri Dekat Kampus UMS
+                    </span>
+
+                    <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight text-gray-900 mb-6 leading-tight">
+                        Hunian Nyaman.<br>
+                        <span class="text-gradient">Tenang &amp; Syar'i.</span>
+                    </h1>
+
+                    <p class="mt-4 max-w-2xl mx-auto text-xl text-gray-500 font-light leading-relaxed">
+                        Kos Muslimah Humaira menghadirkan pengalaman tinggal yang modern, aman, dan mendukung produktivitas akademikmu di Surakarta.
+                    </p>
+
+                    <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center items-center">
+                        <a href="#kamar"
+                           class="w-full sm:w-auto px-8 py-4 rounded-full bg-gradient-brand text-white font-semibold text-lg hover:shadow-lg hover:shadow-brand-500/30 transition-all hover:scale-105 active:scale-95 flex items-center justify-center gap-2">
+                            Lihat Tipe Kamar <i data-lucide="arrow-right" class="w-5 h-5" aria-hidden="true"></i>
+                        </a>
+                        <a href="https://wa.me/6289678687657?text=Halo%20Pak%20Rudi%20%28Kos%20Muslimah%20Humaira%29%2C%20saya%20ingin%20bertanya%20tentang%20kamar%20yang%20tersedia."
+                           target="_blank" rel="noopener noreferrer"
+                           class="w-full sm:w-auto px-8 py-4 rounded-full bg-white text-gray-900 font-semibold text-lg border border-gray-200 hover:bg-gray-50 transition-all hover:scale-105 active:scale-95 flex items-center justify-center gap-2">
+                            <i data-lucide="message-circle" class="w-5 h-5 text-green-600" aria-hidden="true"></i> Chat WhatsApp
+                        </a>
                     </div>
                 </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Fasilitas Bento Grid -->
-    <section id="fasilitas" class="py-24 bg-gray-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16 fade-in-up">
-                <h2 class="text-4xl md:text-5xl font-bold tracking-tight text-gray-900 mb-4">Semua yang kamu butuhkan.</h2>
-                <p class="text-xl text-gray-500 max-w-2xl mx-auto">Fasilitas lengkap yang dirancang untuk kenyamanan dan keamanan maksimal.</p>
+                <div class="mt-16 fade-in-up" style="--d:.15s">
+                    <figure class="relative rounded-3xl overflow-hidden shadow-2xl shadow-gray-200/50 border border-gray-100">
+                        <!-- AUTO-SWAP: begitu assets/images/hero.jpg ada, foto asli otomatis dipakai -->
+                        <img src="assets/images/hero.jpg"
+                             alt="Interior kamar kos yang modern dan bersih"
+                             width="1600" height="900"
+                             fetchpriority="high" decoding="async"
+                             class="img-hd w-full h-[400px] md:h-[600px] object-cover hover:scale-105 transition-transform duration-700"
+                             onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1600&q=85';">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" aria-hidden="true"></div>
+                        <figcaption class="absolute bottom-8 left-8 text-white">
+                            <p class="text-sm font-medium opacity-90">Interior Premium</p>
+                            <p class="text-2xl font-bold">Desain Minimalis Modern</p>
+                        </figcaption>
+                    </figure>
+                </div>
             </div>
+        </section>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div class="md:col-span-2 bg-white rounded-3xl p-8 shadow-sm border border-gray-100 hover-lift fade-in-up relative overflow-hidden group">
-                    <div class="relative z-10">
-                        <div class="w-12 h-12 bg-brand-100 rounded-2xl flex items-center justify-center mb-4 text-brand-600">
-                            <i data-lucide="shield-check" class="w-6 h-6"></i>
+        <!-- ================= FASILITAS ================= -->
+        <section id="fasilitas" class="py-24 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16 fade-in-up">
+                    <h2 class="text-4xl md:text-5xl font-bold tracking-tight text-gray-900 mb-4">Semua yang kamu butuhkan.</h2>
+                    <p class="text-xl text-gray-500 max-w-2xl mx-auto">Fasilitas lengkap yang dirancang untuk kenyamanan dan keamanan maksimal.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                    <article class="md:col-span-2 bg-white rounded-3xl p-8 shadow-sm border border-gray-100 hover-lift fade-in-up relative overflow-hidden group">
+                        <div class="relative z-10">
+                            <div class="w-12 h-12 bg-brand-100 rounded-2xl flex items-center justify-center mb-4 text-brand-600" aria-hidden="true">
+                                <i data-lucide="shield-check" class="w-6 h-6"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-900 mb-2">Lingkungan 100% Muslimah &amp; Syar'i</h3>
+                            <p class="text-gray-500 max-w-md">Khusus putri, dengan pengawasan pengelola kos (Pak Rudi) yang ramah dan tegas. Menciptakan suasana tenang untuk belajar dan beribadah.</p>
                         </div>
-                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Lingkungan 100% Muslimah & Syar'i</h3>
-                        <p class="text-gray-500 max-w-md">Khusus putri, dengan pengawasan penjaga kos yang ramah dan tegas. Menciptakan suasana tenang untuk belajar dan beribadah.</p>
-                    </div>
-                    <!-- GANTI src DENGAN: assets/images/fasilitas-1.jpg -->
-                    <img src="assets/images/fasilitas-1.jpg" alt="Lingkungan kos yang tenang" width="800" height="600" class="absolute right-0 bottom-0 w-1/2 h-full object-cover rounded-l-3xl opacity-80 group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=800&q=80'">
+                        <img src="assets/images/fasilitas-1.jpg"
+                             alt="Suasana lingkungan kos yang tenang dan nyaman"
+                             width="800" height="600" loading="lazy" decoding="async"
+                             class="img-hd absolute right-0 bottom-0 w-1/2 h-full object-cover rounded-l-3xl opacity-80 group-hover:scale-105 transition-transform duration-500"
+                             onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=800&q=85';">
+                    </article>
+
+                    <article class="bg-white rounded-3xl p-8 shadow-sm border border-gray-100 hover-lift fade-in-up flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 bg-blue-100 rounded-2xl flex items-center justify-center mb-4 text-blue-600" aria-hidden="true">
+                                <i data-lucide="map-pin" class="w-6 h-6"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">5 Menit ke UMS</h3>
+                            <p class="text-gray-500 text-sm">Lokasi strategis, bisa ditempuh dengan jalan kaki atau berkendara singkat.</p>
+                        </div>
+                    </article>
+
+                    <article class="bg-white rounded-3xl p-8 shadow-sm border border-gray-100 hover-lift fade-in-up flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 bg-purple-100 rounded-2xl flex items-center justify-center mb-4 text-purple-600" aria-hidden="true">
+                                <i data-lucide="wifi" class="w-6 h-6"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">WiFi High-Speed 100 Mbps</h3>
+                            <p class="text-gray-500 text-sm">Koneksi internet kencang &amp; stabil untuk mendukung kegiatan kuliah online dan hiburan.</p>
+                        </div>
+                    </article>
+
+                    <article class="bg-white rounded-3xl p-8 shadow-sm border border-gray-100 hover-lift fade-in-up flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 bg-green-100 rounded-2xl flex items-center justify-center mb-4 text-green-600" aria-hidden="true">
+                                <i data-lucide="video" class="w-6 h-6"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">CCTV 24 Jam</h3>
+                            <p class="text-gray-500 text-sm">Keamanan terpantau di setiap sudut area kos untuk ketenangan penghuni kos.</p>
+                        </div>
+                    </article>
+
+                    <article class="md:col-span-2 bg-gradient-brand rounded-3xl p-8 shadow-lg shadow-brand-500/20 hover-lift fade-in-up text-white flex flex-col md:flex-row items-center gap-6">
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-bold mb-2">Dapur &amp; Ruang Makan Bersama</h3>
+                            <p class="text-brand-50">Dilengkapi dengan peralatan masak lengkap, kulkas, dan dapur set.</p>
+                        </div>
+                        <div class="w-full md:w-1/3">
+                            <img src="assets/images/dapur.jpg"
+                                 alt="Dapur bersama yang bersih dan lengkap"
+                                 width="600" height="400" loading="lazy" decoding="async"
+                                 class="img-hd rounded-2xl shadow-lg border-2 border-white/20 w-full h-auto"
+                                 onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=600&q=85';">
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= TIPE KAMAR ================= -->
+        <section id="kamar" class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16 fade-in-up">
+                    <h2 class="text-4xl md:text-5xl font-bold tracking-tight text-gray-900 mb-4">Pilih kamar yang sesuai.</h2>
+                    <p class="text-xl text-gray-500">Harga transparan, tanpa biaya deposit.</p>
                 </div>
 
-                <div class="bg-white rounded-3xl p-8 shadow-sm border border-gray-100 hover-lift fade-in-up flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 bg-blue-100 rounded-2xl flex items-center justify-center mb-4 text-blue-600">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                    <!-- STANDARD -->
+                    <article class="bg-gray-50 rounded-3xl p-8 border border-gray-100 hover-lift fade-in-up flex flex-col">
+                        <div class="mb-6">
+                            <h3 class="text-2xl font-bold text-gray-900">Tipe Standard</h3>
+                            <p class="text-gray-500 text-sm mt-1">Cocok untuk mahasiswa hemat.</p>
+                        </div>
+                        <p class="mb-6">
+                            <span class="text-4xl font-bold text-gray-900">Rp 950.000</span>
+                            <span class="text-gray-500">/bulan</span>
+                        </p>
+                        <ul class="space-y-4 mb-8 flex-1">
+                            <li class="flex items-start gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-brand-500 flex-shrink-0 mt-0.5" aria-hidden="true"></i><span>Kasur Single &amp; Lemari</span></li>
+                            <li class="flex items-start gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-brand-500 flex-shrink-0 mt-0.5" aria-hidden="true"></i><span>Meja Belajar</span></li>
+                            <li class="flex items-start gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-brand-500 flex-shrink-0 mt-0.5" aria-hidden="true"></i><span>Kamar Mandi Luar (Bersih)</span></li>
+                        </ul>
+                        <a href="https://wa.me/6289678687657?text=Halo%20Pak%20Rudi%2C%20saya%20tertarik%20dengan%20Tipe%20Standard%20di%20Kos%20Muslimah%20Humaira."
+                           target="_blank" rel="noopener noreferrer"
+                           class="w-full py-3 rounded-full border-2 border-gray-900 text-gray-900 font-semibold text-center hover:bg-gray-900 hover:text-white transition-all">
+                            Pilih Standard
+                        </a>
+                    </article>
+
+                    <!-- PREMIUM -->
+                    <article class="bg-white rounded-3xl p-8 border-2 border-brand-500 shadow-xl shadow-brand-500/10 hover-lift fade-in-up flex flex-col relative">
+                        <span class="absolute top-0 right-0 bg-brand-500 text-white text-xs font-bold px-3 py-1 rounded-bl-xl rounded-tr-2xl">PALING LARIS</span>
+                        <div class="mb-6">
+                            <h3 class="text-2xl font-bold text-gray-900">Tipe Premium</h3>
+                            <p class="text-gray-500 text-sm mt-1">Keseimbangan sempurna.</p>
+                        </div>
+                        <p class="mb-6">
+                            <span class="text-4xl font-bold text-gradient">Rp 1.000.000</span>
+                            <span class="text-gray-500">/bulan</span>
+                        </p>
+                        <ul class="space-y-4 mb-8 flex-1">
+                            <li class="flex items-start gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-brand-500 flex-shrink-0 mt-0.5" aria-hidden="true"></i><span><strong class="text-gray-900">AC &amp; Kamar Mandi Dalam</strong></span></li>
+                            <li class="flex items-start gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-brand-500 flex-shrink-0 mt-0.5" aria-hidden="true"></i><span>Kasur Single Premium</span></li>
+                            <li class="flex items-start gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-brand-500 flex-shrink-0 mt-0.5" aria-hidden="true"></i><span>WiFi Kencang &amp; Listrik Token</span></li>
+                        </ul>
+                        <a href="https://wa.me/6289678687657?text=Halo%20Pak%20Rudi%2C%20saya%20tertarik%20dengan%20Tipe%20Premium%20di%20Kos%20Muslimah%20Humaira."
+                           target="_blank" rel="noopener noreferrer"
+                           class="w-full py-3 rounded-full bg-gradient-brand text-white font-semibold text-center hover:shadow-lg hover:shadow-brand-500/30 transition-all">
+                            Pilih Premium
+                        </a>
+                    </article>
+
+                    <!-- VIP -->
+                    <article class="bg-gray-50 rounded-3xl p-8 border border-gray-100 hover-lift fade-in-up flex flex-col">
+                        <div class="mb-6">
+                            <h3 class="text-2xl font-bold text-gray-900">Tipe VIP</h3>
+                            <p class="text-gray-500 text-sm mt-1">Kemewahan maksimal.</p>
+                        </div>
+                        <p class="mb-6">
+                            <span class="text-4xl font-bold text-gray-900">Rp 1.100.000</span>
+                            <span class="text-gray-500">/bulan</span>
+                        </p>
+                        <ul class="space-y-4 mb-8 flex-1">
+                            <li class="flex items-start gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-brand-500 flex-shrink-0 mt-0.5" aria-hidden="true"></i><span>Semua fitur Premium</span></li>
+                            <li class="flex items-start gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-brand-500 flex-shrink-0 mt-0.5" aria-hidden="true"></i><span><strong class="text-gray-900">Kasur Queen Size</strong></span></li>
+                            <li class="flex items-start gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-brand-500 flex-shrink-0 mt-0.5" aria-hidden="true"></i><span>Balkon Pribadi</span></li>
+                        </ul>
+                        <a href="https://wa.me/6289678687657?text=Halo%20Pak%20Rudi%2C%20saya%20tertarik%20dengan%20Tipe%20VIP%20di%20Kos%20Muslimah%20Humaira."
+                           target="_blank" rel="noopener noreferrer"
+                           class="w-full py-3 rounded-full border-2 border-gray-900 text-gray-900 font-semibold text-center hover:bg-gray-900 hover:text-white transition-all">
+                            Pilih VIP
+                        </a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= FAQ ================= -->
+        <section id="faq" class="py-24 bg-gray-50">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12 fade-in-up">
+                    <h2 class="text-4xl md:text-5xl font-bold tracking-tight text-gray-900 mb-4">Pertanyaan umum</h2>
+                    <p class="text-xl text-gray-500">Hal-hal yang paling sering ditanyakan calon penghuni.</p>
+                </div>
+
+                <div class="space-y-4">
+                    <details class="bg-white rounded-2xl border border-gray-100 p-6 fade-in-up">
+                        <summary class="flex items-center justify-between gap-4 font-semibold text-lg text-gray-900">
+                            Berapa harga sewa kamarnya?
+                            <span class="faq-icon text-brand-600 transition-transform duration-300 flex-shrink-0" aria-hidden="true">
+                                <i data-lucide="plus" class="w-5 h-5"></i>
+                            </span>
+                        </summary>
+                        <p class="mt-4 text-gray-600 leading-relaxed">
+                            Mulai <strong>Rp 950.000/bulan</strong> untuk Tipe Standard, <strong>Rp 1.000.000/bulan</strong> untuk Tipe Premium, dan <strong>Rp 1.100.000/bulan</strong> untuk Tipe VIP — tanpa biaya deposit.
+                        </p>
+                    </details>
+
+                    <details class="bg-white rounded-2xl border border-gray-100 p-6 fade-in-up">
+                        <summary class="flex items-center justify-between gap-4 font-semibold text-lg text-gray-900">
+                            Apakah kos ini khusus mahasiswi putri?
+                            <span class="faq-icon text-brand-600 transition-transform duration-300 flex-shrink-0" aria-hidden="true">
+                                <i data-lucide="plus" class="w-5 h-5"></i>
+                            </span>
+                        </summary>
+                        <p class="mt-4 text-gray-600 leading-relaxed">
+                            Ya. Kos Muslimah Humaira adalah hunian <strong>100% muslimah</strong> dengan lingkungan syar'i dan pengawasan pengelola kos, <strong>Pak Rudi</strong>.
+                        </p>
+                    </details>
+
+                    <details class="bg-white rounded-2xl border border-gray-100 p-6 fade-in-up">
+                        <summary class="flex items-center justify-between gap-4 font-semibold text-lg text-gray-900">
+                            Berapa jarak kos ke kampus UMS?
+                            <span class="faq-icon text-brand-600 transition-transform duration-300 flex-shrink-0" aria-hidden="true">
+                                <i data-lucide="plus" class="w-5 h-5"></i>
+                            </span>
+                        </summary>
+                        <p class="mt-4 text-gray-600 leading-relaxed">
+                            Sekitar <strong>5 menit</strong> dari Universitas Muhammadiyah Surakarta, dapat ditempuh dengan jalan kaki atau berkendara singkat.
+                        </p>
+                    </details>
+
+                    <details class="bg-white rounded-2xl border border-gray-100 p-6 fade-in-up">
+                        <summary class="flex items-center justify-between gap-4 font-semibold text-lg text-gray-900">
+                            Fasilitas apa saja yang tersedia?
+                            <span class="faq-icon text-brand-600 transition-transform duration-300 flex-shrink-0" aria-hidden="true">
+                                <i data-lucide="plus" class="w-5 h-5"></i>
+                            </span>
+                        </summary>
+                        <p class="mt-4 text-gray-600 leading-relaxed">
+                            WiFi 100 Mbps, AC, kamar mandi dalam (Tipe Premium &amp; VIP), CCTV 24 jam, dapur dan ruang makan bersama, serta keamanan 24 jam.
+                        </p>
+                    </details>
+
+                    <details class="bg-white rounded-2xl border border-gray-100 p-6 fade-in-up">
+                        <summary class="flex items-center justify-between gap-4 font-semibold text-lg text-gray-900">
+                            Bagaimana cara survei atau berkunjung ke kos?
+                            <span class="faq-icon text-brand-600 transition-transform duration-300 flex-shrink-0" aria-hidden="true">
+                                <i data-lucide="plus" class="w-5 h-5"></i>
+                            </span>
+                        </summary>
+                        <p class="mt-4 text-gray-600 leading-relaxed">
+                            Kunjungan dilayani <strong>dengan janji temu (by appointment)</strong>. Hubungi <strong>Pak Rudi</strong> selaku pengelola via WhatsApp di <a href="https://wa.me/6289678687657?text=Halo%20Pak%20Rudi%2C%20saya%20ingin%20membuat%20janji%20temu%20untuk%20survei%20Kos%20Muslimah%20Humaira." target="_blank" rel="noopener noreferrer" class="text-brand-600 font-semibold hover:text-brand-900">0896-7868-7657</a> untuk mengatur jadwal kunjungan.
+                        </p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= KONTAK ================= -->
+        <section id="kontak" class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16 fade-in-up">
+                    <h2 class="text-4xl md:text-5xl font-bold tracking-tight text-gray-900 mb-4">Siap survei lokasi?</h2>
+                    <p class="text-xl text-gray-500 max-w-2xl mx-auto">Kunjungan dilayani <strong class="text-gray-700">dengan janji temu (by appointment)</strong>. Hubungi kami untuk cek ketersediaan kamar atau jadwalkan kunjungan.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                    <div class="bg-gray-50 rounded-3xl p-8 border border-gray-100 hover-lift fade-in-up">
+                        <div class="w-12 h-12 bg-brand-100 rounded-2xl flex items-center justify-center mb-4 text-brand-600" aria-hidden="true">
                             <i data-lucide="map-pin" class="w-6 h-6"></i>
                         </div>
-                        <h3 class="text-xl font-bold text-gray-900 mb-2">5 Menit ke UMS</h3>
-                        <p class="text-gray-500 text-sm">Lokasi strategis, bisa ditempuh dengan jalan kaki atau berkendara singkat.</p>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Alamat</h3>
+                        <address class="not-italic text-gray-600 leading-relaxed">
+                            Jl. Menco XIV No.14,<br>
+                            Nilasari Baru, Gonilan,<br>
+                            Kartasura, Jawa Tengah 57169
+                        </address>
+                        <a href="https://www.google.com/maps/search/?api=1&amp;query=Jl.%20Menco%20XIV%20No.14%2C%20Nilasari%20Baru%2C%20Gonilan%2C%20Kartasura"
+                           target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 mt-4 text-brand-600 font-semibold hover:text-brand-900 transition-colors">
+                            Buka di Google Maps <i data-lucide="external-link" class="w-4 h-4" aria-hidden="true"></i>
+                        </a>
                     </div>
-                </div>
 
-                <div class="bg-white rounded-3xl p-8 shadow-sm border border-gray-100 hover-lift fade-in-up flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 bg-purple-100 rounded-2xl flex items-center justify-center mb-4 text-purple-600">
-                            <i data-lucide="wifi" class="w-6 h-6"></i>
+                    <div class="bg-gray-50 rounded-3xl p-8 border border-gray-100 hover-lift fade-in-up">
+                        <div class="w-12 h-12 bg-green-100 rounded-2xl flex items-center justify-center mb-4 text-green-600" aria-hidden="true">
+                            <i data-lucide="user" class="w-6 h-6"></i>
                         </div>
-                        <h3 class="text-xl font-bold text-gray-900 mb-2">WiFi High-Speed 100 Mbps</h3>
-                        <p class="text-gray-500 text-sm">Koneksi internet kencang & stabil untuk mendukung kegiatan kuliah online dan hiburan.</p>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Pengelola &amp; Jam Kunjungan</h3>
+                        <p class="text-gray-900 font-semibold">Pak Rudi</p>
+                        <p class="text-gray-600 text-sm mb-3">Pengelola Kos</p>
+                        <p class="text-gray-600 mb-3">
+                            <a href="tel:+6289678687657" class="hover:text-brand-600 transition-colors">0896-7868-7657</a>
+                        </p>
+                        <p class="flex items-start gap-2 text-gray-600 text-sm mb-4">
+                            <i data-lucide="clock" class="w-4 h-4 mt-0.5 flex-shrink-0 text-brand-600" aria-hidden="true"></i>
+                            <span><strong class="text-gray-900">By appointment</strong> — kunjungan dengan janji temu</span>
+                        </p>
+                        <a href="https://wa.me/6289678687657?text=Halo%20Pak%20Rudi%20%28Kos%20Muslimah%20Humaira%29%2C%20saya%20ingin%20bertanya%20tentang%20kamar%20yang%20tersedia."
+                           target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 text-brand-600 font-semibold hover:text-brand-900 transition-colors">
+                            Chat WhatsApp <i data-lucide="message-circle" class="w-4 h-4" aria-hidden="true"></i>
+                        </a>
                     </div>
-                </div>
 
-                <div class="bg-white rounded-3xl p-8 shadow-sm border border-gray-100 hover-lift fade-in-up flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 bg-green-100 rounded-2xl flex items-center justify-center mb-4 text-green-600">
-                            <i data-lucide="video" class="w-6 h-6"></i>
+                    <div class="bg-gradient-brand rounded-3xl p-8 shadow-lg shadow-brand-500/20 hover-lift fade-in-up text-white flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Jadwalkan Janji Temu</h3>
+                            <p class="text-brand-50 mb-6">Survei lokasi dilayani by appointment. Chat Pak Rudi untuk mengatur jadwal kunjungan &amp; cek kamar tersedia.</p>
                         </div>
-                        <h3 class="text-xl font-bold text-gray-900 mb-2">CCTV 24 Jam</h3>
-                        <p class="text-gray-500 text-sm">Keamanan terpantau di setiap sudut area kos untuk ketenangan penghuni kos.</p>
+                        <a href="https://wa.me/6289678687657?text=Halo%20Pak%20Rudi%2C%20saya%20ingin%20membuat%20janji%20temu%20untuk%20survei%20Kos%20Muslimah%20Humaira.%20Apakah%20ada%20jadwal%20yang%20tersedia%3F"
+                           target="_blank" rel="noopener noreferrer"
+                           class="w-full py-3 rounded-full bg-white text-brand-600 font-semibold text-center hover:bg-brand-50 transition-all inline-flex items-center justify-center gap-2">
+                            <i data-lucide="calendar-check" class="w-5 h-5" aria-hidden="true"></i> Buat Janji via WhatsApp
+                        </a>
                     </div>
-                </div>
 
-                <div class="md:col-span-2 bg-gradient-brand rounded-3xl p-8 shadow-lg shadow-brand-500/20 hover-lift fade-in-up text-white flex flex-col md:flex-row items-center gap-6">
-                    <div class="flex-1">
-                        <h3 class="text-2xl font-bold mb-2">Dapur & Ruang Makan Bersama</h3>
-                        <p class="text-brand-100">Dilengkapi dengan peralatan masak lengkap, kulkas, dan dapur set.</p>
-                    </div>
-                    <div class="w-full md:w-1/3">
-                        <!-- GANTI src DENGAN: assets/images/dapur.jpg -->
-                        <img src="assets/images/dapur.jpg" alt="Dapur bersama kos muslimah" width="600" height="400" class="rounded-2xl shadow-lg border-2 border-white/20" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=600&q=80'">
-                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Tipe Kamar -->
-    <section id="kamar" class="py-24 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16 fade-in-up">
-                <h2 class="text-4xl md:text-5xl font-bold tracking-tight text-gray-900 mb-4">Pilih kamar yang sesuai.</h2>
-                <p class="text-xl text-gray-500">Harga transparan, tanpa biaya deposit.</p>
-            </div>
+    </main>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Standard -->
-                <div class="bg-gray-50 rounded-3xl p-8 border border-gray-100 hover-lift fade-in-up flex flex-col">
-                    <div class="mb-6">
-                        <h3 class="text-2xl font-bold text-gray-900">Tipe Standard</h3>
-                        <p class="text-gray-500 text-sm mt-1">Cocok untuk mahasiswa hemat.</p>
-                    </div>
-                    <div class="mb-6">
-                        <span class="text-4xl font-bold text-gray-900">Rp 950.000</span>
-                        <span class="text-gray-500">/bulan</span>
-                    </div>
-                    <ul class="space-y-4 mb-8 flex-1">
-                        <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-brand-500"></i> Kasur Single & Lemari</li>
-                        <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-brand-500"></i> Meja Belajar</li>
-                        <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-brand-500"></i> Kamar Mandi Luar (Bersih)</li>
-                    </ul>
-                    <a href="https://wa.me/6289678687657?text=Halo,%20saya%20tertarik%20dengan%20Tipe%20Standard" target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-full border-2 border-gray-900 text-gray-900 font-semibold text-center hover:bg-gray-900 hover:text-white transition-all">Pilih Standard</a>
-                </div>
-
-                <!-- Premium -->
-                <div class="bg-white rounded-3xl p-8 border-2 border-brand-500 shadow-xl shadow-brand-500/10 hover-lift fade-in-up flex flex-col relative transform md:-translate-y-4">
-                    <div class="absolute top-0 right-0 bg-brand-500 text-white text-xs font-bold px-3 py-1 rounded-bl-xl rounded-tr-2xl">PALING LARIS</div>
-                    <div class="mb-6">
-                        <h3 class="text-2xl font-bold text-gray-900">Tipe Premium</h3>
-                        <p class="text-gray-500 text-sm mt-1">Keseimbangan sempurna.</p>
-                    </div>
-                    <div class="mb-6">
-                        <span class="text-4xl font-bold text-gradient">Rp 1.000.000</span>
-                        <span class="text-gray-500">/bulan</span>
-                    </div>
-                    <ul class="space-y-4 mb-8 flex-1">
-                        <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-brand-500"></i> <strong>AC & Kamar Mandi Dalam</strong></li>
-                        <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-brand-500"></i> Kasur Single Premium</li>
-                        <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-brand-500"></i> WiFi Kencang & Listrik Token</li>
-                    </ul>
-                    <a href="https://wa.me/6281234567890?text=Halo,%20saya%20tertarik%20dengan%20Tipe%20Premium" target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-full bg-gradient-brand text-white font-semibold text-center hover:shadow-lg hover:shadow-brand-500/30 transition-all">Pilih Premium</a>
-                </div>
-
-                <!-- VIP -->
-                <div class="bg-gray-50 rounded-3xl p-8 border border-gray-100 hover-lift fade-in-up flex flex-col">
-                    <div class="mb-6">
-                        <h3 class="text-2xl font-bold text-gray-900">Tipe VIP</h3>
-                        <p class="text-gray-500 text-sm mt-1">Kemewahan maksimal.</p>
-                    </div>
-                    <div class="mb-6">
-                        <span class="text-4xl font-bold text-gray-900">Rp 1.100.000</span>
-                        <span class="text-gray-500">/bulan</span>
-                    </div>
-                    <ul class="space-y-4 mb-8 flex-1">
-                        <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-brand-500"></i> Semua fitur Premium</li>
-                        <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-brand-500"></i> <strong>Kasur Queen Size</strong></li>
-                        <li class="flex items-center gap-3 text-gray-600"><i data-lucide="check" class="w-5 h-5 text-brand-500"></i> Balkon Pribadi</li>
-                    </ul>
-                    <a href="https://wa.me/6289678687657?text=Halo,%20saya%20tertarik%20dengan%20Tipe%20VIP" target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-full border-2 border-gray-900 text-gray-900 font-semibold text-center hover:bg-gray-900 hover:text-white transition-all">Pilih VIP</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
+    <!-- ================= FOOTER ================= -->
     <footer class="bg-gray-50 border-t border-gray-200 pt-16 pb-8">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row justify-between items-center gap-4">
-                <p class="text-gray-400 text-sm">© 2026 Kos Muslimah Humaira UMS. All rights reserved.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mb-12">
+
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="w-8 h-8 rounded-lg bg-gradient-brand flex items-center justify-center text-white font-bold text-lg" aria-hidden="true">H</span>
+                        <span class="font-bold text-lg tracking-tight text-gray-900">Humaira UMS</span>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed max-w-xs">
+                        Kos eksklusif putri dekat Universitas Muhammadiyah Surakarta. Nyaman, aman, dan syar'i.
+                    </p>
+                </div>
+
+                <div>
+                    <h2 class="font-semibold text-gray-900 mb-4 text-sm uppercase tracking-wide">Navigasi</h2>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#beranda" class="text-gray-600 hover:text-brand-600 transition-colors">Beranda</a></li>
+                        <li><a href="#fasilitas" class="text-gray-600 hover:text-brand-600 transition-colors">Fasilitas</a></li>
+                        <li><a href="#kamar" class="text-gray-600 hover:text-brand-600 transition-colors">Tipe Kamar</a></li>
+                        <li><a href="#faq" class="text-gray-600 hover:text-brand-600 transition-colors">FAQ</a></li>
+                        <li><a href="#kontak" class="text-gray-600 hover:text-brand-600 transition-colors">Kontak</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h2 class="font-semibold text-gray-900 mb-4 text-sm uppercase tracking-wide">Kontak</h2>
+                    <address class="not-italic text-sm text-gray-600 leading-relaxed space-y-2">
+                        <p>Jl. Menco XIV No.14, Nilasari Baru,<br>Gonilan, Kartasura, Jawa Tengah 57169</p>
+                        <p>
+                            Pengelola: <strong class="text-gray-900">Rudi</strong><br>
+                            <a href="tel:+6289678687657" class="hover:text-brand-600 transition-colors">0896-7868-7657</a> ·
+                            <a href="https://wa.me/6289678687657" target="_blank" rel="noopener noreferrer" class="hover:text-brand-600 transition-colors">WhatsApp</a>
+                        </p>
+                        <p class="flex items-center gap-2">
+                            <i data-lucide="clock" class="w-4 h-4 text-brand-600" aria-hidden="true"></i>
+                            Kunjungan: dengan janji temu (by appointment)
+                        </p>
+                    </address>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4 pt-8 border-t border-gray-200">
+                <p class="text-gray-600 text-sm">© 2026 Kos Muslimah Humaira UMS. All rights reserved.</p>
                 <div class="flex gap-4">
-                    <a href="#" class="text-gray-400 hover:text-brand-600 transition-colors" aria-label="Instagram"><i data-lucide="instagram" class="w-5 h-5"></i></a>
-                    <a href="#" class="text-gray-400 hover:text-brand-600 transition-colors" aria-label="Facebook"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                    <a href="https://share.google/5fQ1qpLiyrjgU7xo3" target="_blank" rel="noopener noreferrer"
+                       class="text-gray-600 hover:text-brand-600 transition-colors" aria-label="Instagram Kos Muslimah Humaira">
+                        <i data-lucide="instagram" class="w-5 h-5" aria-hidden="true"></i>
+                    </a>
                 </div>
             </div>
         </div>
     </footer>
 
+    <!-- FALLBACK TANPA JS: konten tetap terlihat -->
+    <noscript>
+        <style>.fade-in-up { opacity: 1 !important; transform: none !important; }</style>
+    </noscript>
+
     <script>
-        lucide.createIcons();
-        document.addEventListener('DOMContentLoaded', () => {
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) entry.target.classList.add('visible');
+        if (window.lucide) lucide.createIcons();
+
+        document.addEventListener('DOMContentLoaded', function () {
+
+            /* --- Reveal on scroll --- */
+            var revealEls = document.querySelectorAll('.fade-in-up');
+            if ('IntersectionObserver' in window) {
+                var observer = new IntersectionObserver(function (entries) {
+                    entries.forEach(function (entry) {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('visible');
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+                revealEls.forEach(function (el) { observer.observe(el); });
+            } else {
+                revealEls.forEach(function (el) { el.classList.add('visible'); });
+            }
+
+            /* --- Mobile menu --- */
+            var btn = document.getElementById('mobile-menu-btn');
+            var menu = document.getElementById('mobile-menu');
+
+            function setMenu(open) {
+                menu.classList.toggle('hidden', !open);
+                btn.setAttribute('aria-expanded', String(open));
+                btn.setAttribute('aria-label', open ? 'Tutup menu navigasi' : 'Buka menu navigasi');
+            }
+
+            btn.addEventListener('click', function () {
+                setMenu(menu.classList.contains('hidden'));
+            });
+
+            menu.querySelectorAll('a').forEach(function (link) {
+                link.addEventListener('click', function () { setMenu(false); });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && !menu.classList.contains('hidden')) {
+                    setMenu(false);
+                    btn.focus();
+                }
+            });
+
+            document.addEventListener('click', function (e) {
+                if (!menu.classList.contains('hidden') &&
+                    !menu.contains(e.target) && !btn.contains(e.target)) {
+                    setMenu(false);
+                }
+            });
+
+            /* --- Shadow navbar saat scroll (rAF throttle) --- */
+            var nav = document.getElementById('navbar');
+            var ticking = false;
+            window.addEventListener('scroll', function () {
+                if (ticking) return;
+                ticking = true;
+                requestAnimationFrame(function () {
+                    nav.classList.toggle('shadow-sm', window.scrollY > 10);
+                    ticking = false;
                 });
-            }, { threshold: 0.1, rootMargin: "0px 0px -50px 0px" });
-            document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
-        });
-        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
-            document.getElementById('mobile-menu').classList.toggle('hidden');
-        });
-        window.addEventListener('scroll', () => {
-            const nav = document.getElementById('navbar');
-            nav.classList.toggle('shadow-sm', window.scrollY > 10);
+            }, { passive: true });
         });
     </script>
 </body>
